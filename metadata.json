@@ -1,0 +1,6 @@
+{
+  "name": "LogiStock SaaS Portfolio - Vue 3 Pinia Inventory Showcase",
+  "description": "Full-stack inventory accounting and warehouse planning SaaS portfolio built with Vue 3, Pinia Composition API, Tailwind CSS, FastAPI REST integration, interactive analytics, and live Vitest test runner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
